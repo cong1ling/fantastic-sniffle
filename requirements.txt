@@ -1,0 +1,5 @@
+numpy
+chess
+pygame
+cairosvg
+tensorflow
